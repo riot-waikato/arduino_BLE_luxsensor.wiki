@@ -4,3 +4,5 @@ This will contain information about design decisions for anyone who is working o
 
 Current goals:
 - Use Eclipse instead of Arduino IDE to develop, as project is getting complicated and Arduino IDE is too basic.
+- Obtain the new Bluetooth LE module as current one has been discontinued.
+- Improve security and reliability of algorithms.
