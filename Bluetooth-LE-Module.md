@@ -2,6 +2,6 @@ Current Bluetooth module must be configured using nRFgo Studio. This only runs o
 
 nRFgo Studio automatically generates "services.h" which will configure the Bluetooth module. You shouldn't change this auto-generated file.
 
-Unfortunately, the module settings cannot be changed quickly because there is significant overhead in changing Bluetooth module settings. Because of this, the current settings include redundant Bluetooth characteristics -- for example, there are multiple characteristics which transmit light sensor measurements in different ways such as NOTIFY and WRITE.
+Unfortunately, the module settings cannot be changed quickly because there is significant overhead in changing Bluetooth module settings. Because of this, the current settings include redundant Bluetooth characteristics -- for example, there are multiple characteristics which transmit light sensor measurements in different ways such as NOTIFY and INDICATE.
 
 The module has been discontinued and the newer versions can be changed programmatically and this removes that particular problem.
