@@ -4,12 +4,14 @@ Bluetooth LE performs its own error checking but UART does not.
 
 UART messages are separated by NL characters.
 
-Message format for a light measurement packet is an ASCII string:
+Message format for a light measurement packet:
 
-"lux <device_id> <lux_value> <seq_num>"
+<data_type> <device_id> <lux_value> <seq_num> <checksum> <\NL>"
 
+data_type: 1 byte
 device_id: 2 bytes
 lux_value: 4 bytes (float)
 seq_num: 4 bytes
+checksum: ? bytes
 
 The same values are sent via Bluetooth but the low-level packet format is handled by the Bluetooth firmware.
